@@ -1,34 +1,47 @@
+
 name: Toshkent Vohasi Quiz
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # 09:00
-    - cron: "0 6 * * *"   # 11:00
-    - cron: "0 9 * * *"   # 14:00
-    - cron: "0 11 * * *"  # 16:00
-    - cron: "0 13 * * *"  # 18:00
+    - cron: "0 4 * * *"   # 09:00 Toshkent vaqti
+    - cron: "0 6 * * *"   # 11:00 Toshkent vaqti
+    - cron: "0 9 * * *"   # 14:00 Toshkent vaqti
+    - cron: "0 11 * * *"  # 16:00 Toshkent vaqti
+    - cron: "0 13 * * *"  # 18:00 Toshkent vaqti
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: toshkent-vohasi-quiz
+  cancel-in-progress: false
+
 jobs:
   send-quiz:
+    name: Kanalga viktorina yuborish
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+
     steps:
-      - name: Kodni yuklash
+      - name: Repository kodlarini yuklash
         uses: actions/checkout@v4
-      - name: Python o'rnatish
+
+      - name: Python 3.12 ni sozlash
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Kutubxonalarni o'rnatish
+
+      - name: Kerakli kutubxonalarni o‘rnatish
         run: |
-          pip install python-telegram-bot==22.8
+          python -m pip install --upgrade pip
+          pip install "python-telegram-bot==22.8"
           pip install tzdata
-      - name: Quiz yuborish
+
+      - name: Viktorina savolini kanalga yuborish
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHANNEL_ID: "@toshkent_vohasi"
           GITHUB_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           SCHEDULE_CRON: ${{ github.event.schedule }}
