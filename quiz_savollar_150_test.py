@@ -11,7 +11,7 @@ QUESTIONS = [
     {
         'id': 126,
         'topic': 'Ma’naviy meros va allomalar',
-        'question': '2001-yilda O‘zbekistonda qaysi qadimiy yozma yodgorlikning 2700 yillik yubileyi nishonlangan?',
+        'question': '2001-yilda O‘zbekistonda “Avesto” yaratilganining necha yilligi nishonlangan?',
         'options': ['1500', '2000', '2700', '3000'],
         'correct_option_id': 2,
         'explanation': '"Avesto"ning 2700 yilligi 2001-yilda nishonlangan.',
