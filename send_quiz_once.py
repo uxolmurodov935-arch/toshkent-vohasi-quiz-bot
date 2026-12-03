@@ -225,9 +225,9 @@ async def send_quiz():
             f"{question.get('id')}-savolda bo‘sh yoki matn bo‘lmagan variant bor."
         )
 
-    poll_title = f"{topic}\n\n{question_text}"
-    if selection["is_test"]:
-        poll_title = "🧪 SINOV VIKTORINASI\n\n" + poll_title
+    # Kanalda faqat savol matni ko‘rinadi:
+    # mavzu nomi va sinov belgisi chiqarilmaydi.
+    poll_title = question_text
 
     if len(poll_title) > 300:
         raise ValueError(
