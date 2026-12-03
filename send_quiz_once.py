@@ -17,31 +17,33 @@ logging.basicConfig(
 )
 
 CHANNEL_ID = os.getenv("CHANNEL_ID", "@toshkent_vohasi").strip()
-TASHKENT = ZoneInfo("Asia/Tashkent")
+TASHKENT_TZ = ZoneInfo("Asia/Tashkent")
 
-# 150 ta savol = 30 kun x 5 ta savol.
+# 150 savol = 30 kun x 5 savol.
 START_DATE = date(2026, 12, 3)
 TOTAL_DAYS = 30
 
-# GitHub Actions cron UTC vaqtida ishlaydi. Toshkent UTC+5.
-CRON_SLOTS = {
-    "0 4 * * *": 0,   # 09:00
-    "0 6 * * *": 1,   # 11:00
-    "0 9 * * *": 2,   # 14:00
-    "0 11 * * *": 3,  # 16:00
-    "0 13 * * *": 4,  # 18:00
+# GitHub Actions cron UTC vaqti; Toshkent UTC+5.
+# 04:00 UTC=09:00, 06:00=11:00, 09:00=14:00,
+# 11:00=16:00, 13:00=18:00.
+CRON_TO_SLOT = {
+    "0 4 * * *": 0,
+    "0 6 * * *": 1,
+    "0 9 * * *": 2,
+    "0 11 * * *": 3,
+    "0 13 * * *": 4,
 }
 SLOT_HOURS = (9, 11, 14, 16, 18)
 
-REPO = os.getenv(
+GITHUB_REPOSITORY = os.getenv(
     "GITHUB_REPOSITORY",
     "uxolmurodov935-arch/toshkent-vohasi-quiz-bot",
 ).strip()
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
 
 
-def github_request(url, method="GET", payload=None):
-    """GitHub Contents API bilan xavfsiz so‘rov."""
+def github_api_request(url, method="GET", payload=None):
+    """GitHub Contents API bilan xavfsiz so‘rov almashadi."""
     headers = {
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
@@ -50,188 +52,259 @@ def github_request(url, method="GET", payload=None):
     if GITHUB_TOKEN:
         headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
 
-    data = None
+    body = None
     if payload is not None:
-        data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
 
     request = urllib.request.Request(
-        url,
-        data=data,
+        url=url,
+        data=body,
         headers=headers,
         method=method,
     )
-    with urllib.request.urlopen(request, timeout=25) as response:
+    with urllib.request.urlopen(request, timeout=20) as response:
         response_text = response.read().decode("utf-8")
         return json.loads(response_text) if response_text else {}
 
 
-def get_archive():
-    """archive.json ichidagi postlar va fayl SHA qiymatini oladi."""
+def load_archive():
+    """archive.json faylini o‘qiydi; arxiv xatosi post yuborishga xalaqit bermaydi."""
     if not GITHUB_TOKEN:
-        logging.warning("GITHUB_TOKEN yo‘q. Arxiv yangilanmaydi.")
+        logging.warning("GITHUB_TOKEN yo‘q: arxiv o‘qilmaydi va yangilanmaydi.")
         return [], None
 
-    url = f"https://api.github.com/repos/{REPO}/contents/archive.json"
+    url = (
+        "https://api.github.com/repos/"
+        f"{GITHUB_REPOSITORY}/contents/archive.json"
+    )
+
     try:
-        result = github_request(url)
-        sha = result.get("sha")
-        encoded = result.get("content", "")
+        response = github_api_request(url)
+        file_sha = response.get("sha")
+        encoded = response.get("content", "")
         decoded = base64.b64decode(encoded).decode("utf-8")
         data = json.loads(decoded) if decoded.strip() else []
+
         if isinstance(data, list):
-            return data, sha
-        logging.warning("archive.json ro‘yxat emas. Arxivni yangilash hozircha o‘tkazib yuboriladi.")
-        return [], None
-    except urllib.error.HTTPError as exc:
-        if exc.code == 404:
-            logging.info("archive.json topilmadi; yangi arxiv yaratiladi.")
+            return data, file_sha
+
+        logging.warning("archive.json ro‘yxat emas; bo‘sh arxivdan boshlaymiz.")
+        return [], file_sha
+
+    except urllib.error.HTTPError as error:
+        if error.code == 404:
+            logging.info("archive.json topilmadi; birinchi arxiv yaratiladi.")
             return [], None
-        logging.warning("Arxivni o‘qishda GitHub API xatosi: %s", exc)
+        logging.warning("GitHub arxivini o‘qish xatosi: %s", error)
         return [], None
-    except Exception as exc:
-        logging.warning("Arxiv o‘qilmadi: %s", exc)
+
+    except Exception:
+        logging.exception("GitHub arxivini o‘qib bo‘lmadi.")
         return [], None
 
 
-def save_archive(archive, sha):
-    """Post havolasini archive.json fayliga yozadi. Xato bo‘lsa post bekor qilinmaydi."""
+def save_archive(archive, file_sha):
+    """Post yuborilgandan keyin arxivni saqlaydi."""
     if not GITHUB_TOKEN:
-        logging.warning("GITHUB_TOKEN yo‘q: Telegram posti yuborildi, ammo arxiv saqlanmadi.")
+        logging.warning("GITHUB_TOKEN yo‘q: Telegram posti yuborildi, arxiv saqlanmadi.")
         return
 
-    url = f"https://api.github.com/repos/{REPO}/contents/archive.json"
-    raw = json.dumps(archive, ensure_ascii=False, indent=2).encode("utf-8")
+    url = (
+        "https://api.github.com/repos/"
+        f"{GITHUB_REPOSITORY}/contents/archive.json"
+    )
+    file_bytes = json.dumps(
+        archive,
+        ensure_ascii=False,
+        indent=2,
+    ).encode("utf-8")
+
     payload = {
         "message": "Update Toshkent Vohasi quiz archive",
-        "content": base64.b64encode(raw).decode("ascii"),
+        "content": base64.b64encode(file_bytes).decode("ascii"),
     }
-    if sha:
-        payload["sha"] = sha
+    if file_sha:
+        payload["sha"] = file_sha
 
     try:
-        github_request(url, method="PUT", payload=payload)
-        logging.info("archive.json yangilandi.")
-    except Exception as exc:
-        logging.error("Telegram posti yuborildi, lekin archive.json saqlanmadi: %s", exc)
+        github_api_request(url, method="PUT", payload=payload)
+        logging.info("archive.json muvaffaqiyatli yangilandi.")
+    except Exception:
+        # Telegramga yuborilgan post arxivdagi xato sabab bekor qilinmaydi.
+        logging.exception("Telegram posti yuborildi, ammo archive.json saqlanmadi.")
 
 
-def choose_question(now):
-    """Sinov rejimida 1-savolni, jadvalda esa vaqtga mos savolni tanlaydi."""
+def select_question(now):
+    """
+    Qo‘lda TEST_MODE=true bo‘lsa 1-savolni yuboradi.
+    Schedule triggerida sana va UTC cron bo‘yicha kerakli savolni tanlaydi.
+    """
     test_mode = os.getenv("TEST_MODE", "false").strip().lower() in {
         "1", "true", "yes", "on"
     }
-    schedule = os.getenv("SCHEDULE_CRON", "").strip()
+    cron_value = os.getenv("SCHEDULE_CRON", "").strip()
 
-    if test_mode and not schedule:
-        logging.info("SINOV REJIMI: 1-savol yuborish tanlandi.")
-       return 0, None, f"TEST-{now.strftime('%Y%m%d-%H%M%S')}", True
+    if test_mode and not cron_value:
+        logging.info("SINOV REJIMI: savollar bazasidagi 1-savol tanlandi.")
+        return {
+            "question_index": 0,
+            "day_number": None,
+            "slot_number": None,
+            "scheduled_time": "TEST-" + now.strftime("%Y%m%d-%H%M%S"),
+            "is_test": True,
+        }
 
     day_number = (now.date() - START_DATE).days + 1
-    if not 1 <= day_number <= TOTAL_DAYS:
+    if day_number < 1 or day_number > TOTAL_DAYS:
         logging.info(
-            "Jadval davri faol emas. Boshlanish sanasi: %s; bugun: %s.",
+            "Viktorina davri faol emas. Boshlanish sanasi: %s.",
             START_DATE.isoformat(),
-            now.date().isoformat(),
         )
         return None
 
-    slot = CRON_SLOTS.get(schedule)
-    if slot is None:
-        logging.error("SCHEDULE_CRON tanilmadi: %r", schedule)
+    slot_number = CRON_TO_SLOT.get(cron_value)
+    if slot_number is None:
+        logging.error(
+            "SCHEDULE_CRON tanilmadi: %r. Workflow cron jadvalini tekshiring.",
+            cron_value,
+        )
         return None
 
-    question_index = (day_number - 1) * 5 + slot
-    return question_index, day_number, f"{SLOT_HOURS[slot]:02d}:00", False
+    question_index = (day_number - 1) * 5 + slot_number
+    if question_index < 0 or question_index >= len(QUESTIONS):
+        raise IndexError(
+            f"Savol indeksi {question_index}; savollar soni {len(QUESTIONS)}."
+        )
+
+    return {
+        "question_index": question_index,
+        "day_number": day_number,
+        "slot_number": slot_number + 1,
+        "scheduled_time": f"{SLOT_HOURS[slot_number]:02d}:00",
+        "is_test": False,
+    }
 
 
-async def main():
-    logging.info("Viktorina skripti ishga tushdi.")
+async def send_quiz():
+    """Tanlangan savolni Telegram kanaliga Quiz Poll shaklida yuboradi."""
+    bot_token = os.getenv("BOT_TOKEN", "").strip()
+    if not bot_token:
+        raise RuntimeError(
+            "BOT_TOKEN topilmadi. GitHub Secrets ichida BOT_TOKEN ni tekshiring."
+        )
 
-    token = os.getenv("BOT_TOKEN", "").strip()
-    if not token:
-        raise RuntimeError("BOT_TOKEN topilmadi. GitHub Secrets ichida BOT_TOKEN bo‘lishi kerak.")
     if not CHANNEL_ID:
-        raise RuntimeError("CHANNEL_ID bo‘sh. Masalan: @toshkent_vohasi")
-    if len(QUESTIONS) != 150:
-        logging.warning("Savollar bankida 150 ta emas, %s ta savol bor.", len(QUESTIONS))
+        raise RuntimeError("CHANNEL_ID bo‘sh. @toshkent_vohasi qiymatini tekshiring.")
 
-    now = datetime.now(TASHKENT)
-    selection = choose_question(now)
+    if not isinstance(QUESTIONS, list) or len(QUESTIONS) != 150:
+        raise RuntimeError(
+            "quiz_savollar_150_test.py ichida aynan 150 ta savol bo‘lishi kerak."
+        )
+
+    now = datetime.now(TASHKENT_TZ)
+    selection = select_question(now)
     if selection is None:
-        logging.warning("Hozir yuboriladigan savol tanlanmadi. Telegramga post yuborilmadi.")
         return
 
-    question_index, day_number, target_time, is_test = selection
-    if not 0 <= question_index < len(QUESTIONS):
-        raise IndexError(f"Savol indeksi noto‘g‘ri: {question_index}")
-
-    question = QUESTIONS[question_index]
-    options = question.get("options", [])
-    correct_option_id = int(question.get("correct_option_id", -1))
+    question = QUESTIONS[selection["question_index"]]
+    question_text = str(question["question"]).strip()
+    topic = str(question.get("topic", "Viktorina")).strip()
+    options = question["options"]
+    correct_index = int(question["correct_option_id"])
 
     if len(options) != 4:
-        raise ValueError(f"{question.get('id')}-savolda 4 ta variant bo‘lishi kerak.")
-    if not 0 <= correct_option_id < len(options):
-        raise ValueError(f"{question.get('id')}-savolda to‘g‘ri javob indeksi noto‘g‘ri.")
+        raise ValueError(
+            f"{question.get('id')}-savolda javob variantlari 4 ta emas."
+        )
+    if not 0 <= correct_index < 4:
+        raise ValueError(
+            f"{question.get('id')}-savolda to‘g‘ri javob indeksi xato."
+        )
+    if any(not isinstance(option, str) or not option.strip() for option in options):
+        raise ValueError(
+            f"{question.get('id')}-savolda bo‘sh yoki matn bo‘lmagan variant bor."
+        )
 
-    prefix = "🧪 SINOV VIKTORINASI\n\n" if is_test else ""
-    poll_question = f"{prefix}{question['topic']}\n\n{question['question']}"
-    if len(poll_question) > 300:
-        raise ValueError(f"{question.get('id')}-savol Telegram uchun 300 belgidan uzun.")
-    if any(not isinstance(option, str) or not 1 <= len(option) <= 100 for option in options):
-        raise ValueError(f"{question.get('id')}-savol variantlari 1–100 belgi oralig‘ida bo‘lishi kerak.")
+    poll_title = f"{topic}\n\n{question_text}"
+    if selection["is_test"]:
+        poll_title = "🧪 SINOV VIKTORINASI\n\n" + poll_title
 
-    explanation = str(question.get("explanation", f"To‘g‘ri javob: {options[correct_option_id]}"))[:200]
+    if len(poll_title) > 300:
+        raise ValueError(
+            f"{question.get('id')}-savol Telegram so‘rov limiti (300 belgi)dan uzun."
+        )
+    if any(len(option) > 100 for option in options):
+        raise ValueError(
+            f"{question.get('id')}-savol variantlaridan biri 100 belgidan uzun."
+        )
 
-    archive, archive_sha = get_archive()
-    date_key = now.date().isoformat()
-    already_sent = any(
-        item.get("date") == date_key and item.get("time") == target_time
-        for item in archive
-    )
-    if already_sent:
-        logging.info("%s %s uchun savol avval yuborilgan. Takror yuborilmadi.", date_key, target_time)
-        return
+    explanation = str(
+        question.get("explanation")
+        or f"To‘g‘ri javob: {options[correct_index]}"
+    )[:200]
+
+    archive, archive_sha = load_archive()
+    today = now.date().isoformat()
+    scheduled_time = selection["scheduled_time"]
+
+    if not selection["is_test"]:
+        duplicate_exists = any(
+            row.get("date") == today and row.get("time") == scheduled_time
+            for row in archive
+        )
+        if duplicate_exists:
+            logging.info(
+                "%s %s savoli oldin yuborilgan; takroriy post yuborilmadi.",
+                today,
+                scheduled_time,
+            )
+            return
 
     logging.info(
-        "Telegramga yuborish boshlandi: savol_id=%s, kanal=%s, sinov=%s",
+        "Telegramga yuborish boshlandi. Savol ID: %s; kanal: %s",
         question.get("id"),
         CHANNEL_ID,
-        is_test,
     )
 
-    async with Bot(token) as bot:
+    async with Bot(token=bot_token) as bot:
         message = await bot.send_poll(
             chat_id=CHANNEL_ID,
-            question=poll_question,
+            question=poll_title,
             options=options,
             type="quiz",
-            correct_option_id=correct_option_id,
+            correct_option_id=correct_index,
             is_anonymous=True,
             explanation=explanation,
         )
 
-    if not message or not message.message_id:
-        raise RuntimeError("Telegram API xabar ID qaytarmadi; post yuborilgani tasdiqlanmadi.")
+    post_url = (
+        f"https://t.me/{CHANNEL_ID.lstrip('@')}/{message.message_id}"
+        if CHANNEL_ID.startswith("@")
+        else ""
+    )
 
-    channel_username = CHANNEL_ID.lstrip("@")
-    post_url = f"https://t.me/{channel_username}/{message.message_id}"
-    archive.append({
-        "date": date_key,
-        "time": target_time,
-        "topic": question["topic"],
-        "question": question["question"],
+    archive_row = {
+        "date": today,
+        "time": scheduled_time,
+        "topic": topic,
+        "question": question_text,
         "url": post_url,
         "message_id": message.message_id,
-        "day": day_number,
-        "question_id": question["id"],
-        "test": is_test,
-    })
+        "day": selection["day_number"],
+        "slot": selection["slot_number"],
+        "question_id": question.get("id"),
+        "test": selection["is_test"],
+    }
+    archive.append(archive_row)
     save_archive(archive, archive_sha)
 
-    logging.info("TELEGRAMGA MUVAFFAQIYATLI YUBORILDI: %s", post_url)
+    logging.info("TELEGRAMGA MUVAFFAQIYATLI YUBORILDI.")
+    logging.info("Telegram message_id: %s", message.message_id)
+    if post_url:
+        logging.info("Post havolasi: %s", post_url)
 
 
 if __name__ == "__main__":
     import asyncio
-    asyncio.run(main())
+
+    asyncio.run(send_quiz())
