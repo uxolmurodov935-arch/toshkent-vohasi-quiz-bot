@@ -962,5 +962,17 @@
     "slot": 4,
     "question_id": 81,
     "test": false
+  },
+  {
+    "date": "2026-12-03",
+    "time": "18:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "O'zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8022",
+    "message_id": 8022,
+    "day": 1,
+    "slot": 5,
+    "question_id": 21,
+    "test": false
   }
 ]
