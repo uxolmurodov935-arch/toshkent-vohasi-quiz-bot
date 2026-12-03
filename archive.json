@@ -926,5 +926,17 @@
     "slot": null,
     "question_id": 126,
     "test": true
+  },
+  {
+    "date": "2026-12-03",
+    "time": "TEST-20261203-110424",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "2001-yilda O‘zbekistonda “Avesto” yaratilganining necha yilligi nishonlangan?",
+    "url": "https://t.me/toshkent_vohasi/8016",
+    "message_id": 8016,
+    "day": null,
+    "slot": null,
+    "question_id": 126,
+    "test": true
   }
 ]
