@@ -950,5 +950,17 @@
     "slot": 3,
     "question_id": 101,
     "test": false
+  },
+  {
+    "date": "2026-12-03",
+    "time": "16:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "Birlashgan Millatlar Tashkiloti qaysi yili tashkil topgan?",
+    "url": "https://t.me/toshkent_vohasi/8020",
+    "message_id": 8020,
+    "day": 1,
+    "slot": 4,
+    "question_id": 81,
+    "test": false
   }
 ]
