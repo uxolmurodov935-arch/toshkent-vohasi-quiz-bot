@@ -938,5 +938,17 @@
     "slot": null,
     "question_id": 126,
     "test": true
+  },
+  {
+    "date": "2026-12-03",
+    "time": "14:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Ma'naviyat\" so'zi qaysi so'zdan yasalgan?",
+    "url": "https://t.me/toshkent_vohasi/8019",
+    "message_id": 8019,
+    "day": 1,
+    "slot": 3,
+    "question_id": 101,
+    "test": false
   }
 ]
