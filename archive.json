@@ -1022,5 +1022,17 @@
     "slot": 4,
     "question_id": 103,
     "test": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "18:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Qadimgi xalqlardan qolgan yodgorliklar\" asarining muallifi kim?",
+    "url": "https://t.me/toshkent_vohasi/8049",
+    "message_id": 8049,
+    "day": 3,
+    "slot": 5,
+    "question_id": 128,
+    "test": false
   }
 ]
