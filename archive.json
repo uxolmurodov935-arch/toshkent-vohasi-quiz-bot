@@ -1010,5 +1010,17 @@
     "slot": 3,
     "question_id": 1,
     "test": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "16:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Ma'rifat\" nima?",
+    "url": "https://t.me/toshkent_vohasi/8048",
+    "message_id": 8048,
+    "day": 3,
+    "slot": 4,
+    "question_id": 103,
+    "test": false
   }
 ]
