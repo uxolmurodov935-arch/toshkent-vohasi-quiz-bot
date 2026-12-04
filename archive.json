@@ -998,5 +998,17 @@
     "slot": 2,
     "question_id": 127,
     "test": false
+  },
+  {
+    "date": "2026-12-04",
+    "time": "14:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "O'zbekiston Respublikasining Mustaqilligi qachon e'lon qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8047",
+    "message_id": 8047,
+    "day": 2,
+    "slot": 3,
+    "question_id": 1,
+    "test": false
   }
 ]
