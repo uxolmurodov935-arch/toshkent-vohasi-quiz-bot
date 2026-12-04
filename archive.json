@@ -974,5 +974,17 @@
     "slot": 5,
     "question_id": 21,
     "test": false
+  },
+  {
+    "date": "2026-12-04",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Konstitutsiya davlatning qanday hujjati hisoblanadi?",
+    "url": "https://t.me/toshkent_vohasi/8024",
+    "message_id": 8024,
+    "day": 2,
+    "slot": 1,
+    "question_id": 22,
+    "test": false
   }
 ]
