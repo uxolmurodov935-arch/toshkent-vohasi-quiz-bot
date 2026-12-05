@@ -1070,5 +1070,17 @@
     "slot": 3,
     "question_id": 53,
     "test": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "16:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Tib qonunlari\" asarining muallifi kim?",
+    "url": "https://t.me/toshkent_vohasi/8054",
+    "message_id": 8054,
+    "day": 4,
+    "slot": 4,
+    "question_id": 129,
+    "test": false
   }
 ]
