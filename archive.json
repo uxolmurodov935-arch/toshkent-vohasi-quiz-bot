@@ -1058,5 +1058,17 @@
     "slot": 2,
     "question_id": 23,
     "test": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "14:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Abu Nasr Forobiyning \"Fozil odamlar shahri\" asari nimaga bag'ishlangan?",
+    "url": "https://t.me/toshkent_vohasi/8053",
+    "message_id": 8053,
+    "day": 3,
+    "slot": 3,
+    "question_id": 53,
+    "test": false
   }
 ]
