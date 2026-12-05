@@ -1046,5 +1046,17 @@
     "slot": 1,
     "question_id": 91,
     "test": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "11:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Konstitutsiyaning yangi tahriri umumxalq referendumida qachon qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8052",
+    "message_id": 8052,
+    "day": 3,
+    "slot": 2,
+    "question_id": 23,
+    "test": false
   }
 ]
