@@ -1082,5 +1082,17 @@
     "slot": 4,
     "question_id": 129,
     "test": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "18:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "O'zbekistonda birinchi umumxalq Prezident saylovi qachon o'tkazilgan?",
+    "url": "https://t.me/toshkent_vohasi/8055",
+    "message_id": 8055,
+    "day": 4,
+    "slot": 5,
+    "question_id": 2,
+    "test": false
   }
 ]
