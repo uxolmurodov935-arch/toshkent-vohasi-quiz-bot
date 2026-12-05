@@ -1034,5 +1034,17 @@
     "slot": 5,
     "question_id": 128,
     "test": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "09:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "\"Harakatlar strategiyasi\" qaysi yillarni qamrab olgan?",
+    "url": "https://t.me/toshkent_vohasi/8051",
+    "message_id": 8051,
+    "day": 3,
+    "slot": 1,
+    "question_id": 91,
+    "test": false
   }
 ]
