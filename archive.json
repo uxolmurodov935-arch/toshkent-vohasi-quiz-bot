@@ -1142,5 +1142,17 @@
     "slot": 4,
     "question_id": 130,
     "test": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Hokimiyatlar bo'linishi nazariyasini rivojlantirgan va \"Qonunlar ruhi haqida\" asarini yozgan mutafakkir kim?",
+    "url": "https://t.me/toshkent_vohasi/8071",
+    "message_id": 8071,
+    "day": 5,
+    "slot": 5,
+    "question_id": 55,
+    "test": false
   }
 ]
