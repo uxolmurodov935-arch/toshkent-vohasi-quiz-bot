@@ -1130,5 +1130,17 @@
     "slot": 3,
     "question_id": 24,
     "test": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "16:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Imom Buxoriy qaysi asari bilan mashhur?",
+    "url": "https://t.me/toshkent_vohasi/8070",
+    "message_id": 8070,
+    "day": 5,
+    "slot": 4,
+    "question_id": 130,
+    "test": false
   }
 ]
