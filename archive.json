@@ -1094,5 +1094,17 @@
     "slot": 5,
     "question_id": 2,
     "test": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "09:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "\"Yangi O'zbekistonning taraqqiyot strategiyasi\" qaysi yillarga mo'ljallangan?",
+    "url": "https://t.me/toshkent_vohasi/8066",
+    "message_id": 8066,
+    "day": 4,
+    "slot": 1,
+    "question_id": 92,
+    "test": false
   }
 ]
