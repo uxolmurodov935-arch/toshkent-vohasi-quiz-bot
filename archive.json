@@ -1118,5 +1118,17 @@
     "slot": 2,
     "question_id": 54,
     "test": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "14:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Davlat hokimiyatining yagona manbai nima?",
+    "url": "https://t.me/toshkent_vohasi/8069",
+    "message_id": 8069,
+    "day": 4,
+    "slot": 3,
+    "question_id": 24,
+    "test": false
   }
 ]
