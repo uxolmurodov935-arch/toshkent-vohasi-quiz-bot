@@ -1154,5 +1154,17 @@
     "slot": 5,
     "question_id": 55,
     "test": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Qonun chiqaruvchi hokimiyatni qaysi organ amalga oshiradi?",
+    "url": "https://t.me/toshkent_vohasi/8074",
+    "message_id": 8074,
+    "day": 5,
+    "slot": 1,
+    "question_id": 25,
+    "test": false
   }
 ]
