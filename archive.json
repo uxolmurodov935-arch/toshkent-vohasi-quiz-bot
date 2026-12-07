@@ -1166,5 +1166,17 @@
     "slot": 1,
     "question_id": 25,
     "test": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Axloq\" so'zi qaysi tildan olingan?",
+    "url": "https://t.me/toshkent_vohasi/8076",
+    "message_id": 8076,
+    "day": 5,
+    "slot": 2,
+    "question_id": 104,
+    "test": false
   }
 ]
