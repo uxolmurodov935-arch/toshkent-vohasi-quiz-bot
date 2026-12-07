@@ -1178,5 +1178,17 @@
     "slot": 2,
     "question_id": 104,
     "test": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "14:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "Amir Temur nomi bilan keng bog‘lanadigan mashhur hikmatli shior qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8077",
+    "message_id": 8077,
+    "day": 6,
+    "slot": 3,
+    "question_id": 105,
+    "test": false
   }
 ]
