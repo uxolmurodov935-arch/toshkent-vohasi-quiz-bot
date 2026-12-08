@@ -1214,5 +1214,17 @@
     "slot": 5,
     "question_id": 56,
     "test": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Oliy Majlis Qonunchilik palatasi nechta deputatdan iborat?",
+    "url": "https://t.me/toshkent_vohasi/8082",
+    "message_id": 8082,
+    "day": 6,
+    "slot": 1,
+    "question_id": 26,
+    "test": false
   }
 ]
