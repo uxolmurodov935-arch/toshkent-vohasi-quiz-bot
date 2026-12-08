@@ -1190,5 +1190,17 @@
     "slot": 3,
     "question_id": 105,
     "test": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "16:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Davlat bayrog'i qachon qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8078",
+    "message_id": 8078,
+    "day": 6,
+    "slot": 4,
+    "question_id": 3,
+    "test": false
   }
 ]
