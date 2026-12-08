@@ -1250,5 +1250,17 @@
     "slot": 3,
     "question_id": 132,
     "test": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "18:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "Vatanparvarlik nima?",
+    "url": "https://t.me/toshkent_vohasi/8086",
+    "message_id": 8086,
+    "day": 7,
+    "slot": 5,
+    "question_id": 106,
+    "test": false
   }
 ]
