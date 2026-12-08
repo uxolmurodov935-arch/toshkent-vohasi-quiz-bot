@@ -1238,5 +1238,17 @@
     "slot": 2,
     "question_id": 131,
     "test": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "14:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Devoni hikmat\" asarining muallifi kim?",
+    "url": "https://t.me/toshkent_vohasi/8085",
+    "message_id": 8085,
+    "day": 7,
+    "slot": 3,
+    "question_id": 132,
+    "test": false
   }
 ]
