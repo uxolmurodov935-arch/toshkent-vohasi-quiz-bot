@@ -1226,5 +1226,17 @@
     "slot": 1,
     "question_id": 26,
     "test": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "11:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Bahouddin Naqshbandning maqbarasi qaysi viloyatda joylashgan?",
+    "url": "https://t.me/toshkent_vohasi/8083",
+    "message_id": 8083,
+    "day": 6,
+    "slot": 2,
+    "question_id": 131,
+    "test": false
   }
 ]
