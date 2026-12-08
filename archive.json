@@ -1202,5 +1202,17 @@
     "slot": 4,
     "question_id": 3,
     "test": false
+  },
+  {
+    "date": "2026-12-08",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "\"Ijtimoiy shartnoma\" asarining muallifi kim?",
+    "url": "https://t.me/toshkent_vohasi/8079",
+    "message_id": 8079,
+    "day": 6,
+    "slot": 5,
+    "question_id": 56,
+    "test": false
   }
 ]
