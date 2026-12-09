@@ -1262,5 +1262,17 @@
     "slot": 5,
     "question_id": 106,
     "test": false
+  },
+  {
+    "date": "2026-12-09",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Senat nechta a'zodan iborat?",
+    "url": "https://t.me/toshkent_vohasi/8098",
+    "message_id": 8098,
+    "day": 7,
+    "slot": 1,
+    "question_id": 27,
+    "test": false
   }
 ]
