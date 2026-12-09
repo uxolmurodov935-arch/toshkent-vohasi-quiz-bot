@@ -1286,5 +1286,17 @@
     "slot": 2,
     "question_id": 4,
     "test": false
+  },
+  {
+    "date": "2026-12-10",
+    "time": "14:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Qonunchilik palatasi deputatlari va Senat a’zolarining vakolat muddati qancha?",
+    "url": "https://t.me/toshkent_vohasi/8100",
+    "message_id": 8100,
+    "day": 8,
+    "slot": 3,
+    "question_id": 28,
+    "test": false
   }
 ]
