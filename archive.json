@@ -1322,5 +1322,17 @@
     "slot": 5,
     "question_id": 133,
     "test": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Konstitutsiyaning yangi tahririga ko'ra Prezident necha yil muddatga saylanadi?",
+    "url": "https://t.me/toshkent_vohasi/8106",
+    "message_id": 8106,
+    "day": 9,
+    "slot": 1,
+    "question_id": 29,
+    "test": false
   }
 ]
