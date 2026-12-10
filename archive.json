@@ -1334,5 +1334,17 @@
     "slot": 1,
     "question_id": 29,
     "test": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "11:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Alisher Navoiy qaysi yili tug'ilgan?",
+    "url": "https://t.me/toshkent_vohasi/8113",
+    "message_id": 8113,
+    "day": 9,
+    "slot": 2,
+    "question_id": 134,
+    "test": false
   }
 ]
