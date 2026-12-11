@@ -1370,5 +1370,17 @@
     "slot": 4,
     "question_id": 108,
     "test": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Suverenitet nima?",
+    "url": "https://t.me/toshkent_vohasi/8119",
+    "message_id": 8119,
+    "day": 9,
+    "slot": 5,
+    "question_id": 59,
+    "test": false
   }
 ]
