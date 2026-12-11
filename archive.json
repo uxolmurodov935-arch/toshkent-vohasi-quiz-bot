@@ -1346,5 +1346,17 @@
     "slot": 2,
     "question_id": 134,
     "test": false
+  },
+  {
+    "date": "2026-12-11",
+    "time": "14:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "BMTning bosh qarorgohi qaysi shaharda joylashgan?",
+    "url": "https://t.me/toshkent_vohasi/8115",
+    "message_id": 8115,
+    "day": 9,
+    "slot": 3,
+    "question_id": 83,
+    "test": false
   }
 ]
