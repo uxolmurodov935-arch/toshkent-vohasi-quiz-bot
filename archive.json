@@ -1394,5 +1394,17 @@
     "slot": 1,
     "question_id": 60,
     "test": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "11:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Davlat madhiyasining musiqasi va so'zlari mualliflari kimlar?",
+    "url": "https://t.me/toshkent_vohasi/8123",
+    "message_id": 8123,
+    "day": 10,
+    "slot": 2,
+    "question_id": 5,
+    "test": false
   }
 ]
