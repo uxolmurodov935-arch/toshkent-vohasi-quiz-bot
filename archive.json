@@ -1418,5 +1418,17 @@
     "slot": 3,
     "question_id": 30,
     "test": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "16:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "O'zbekistonda \"yoshlar\" toifasiga qaysi yosh oralig'idagi fuqarolar kiradi?",
+    "url": "https://t.me/toshkent_vohasi/8125",
+    "message_id": 8125,
+    "day": 10,
+    "slot": 4,
+    "question_id": 94,
+    "test": false
   }
 ]
