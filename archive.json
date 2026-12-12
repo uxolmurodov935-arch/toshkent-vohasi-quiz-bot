@@ -1454,5 +1454,17 @@
     "slot": 1,
     "question_id": 31,
     "test": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "11:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Mustahkam oila yili\" qaysi yil deb e'lon qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8130",
+    "message_id": 8130,
+    "day": 11,
+    "slot": 2,
+    "question_id": 110,
+    "test": false
   }
 ]
