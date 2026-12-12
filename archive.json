@@ -1406,5 +1406,17 @@
     "slot": 2,
     "question_id": 5,
     "test": false
+  },
+  {
+    "date": "2026-12-12",
+    "time": "14:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "O'zbekistonda saylash huquqi necha yoshdan boshlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8124",
+    "message_id": 8124,
+    "day": 10,
+    "slot": 3,
+    "question_id": 30,
+    "test": false
   }
 ]
