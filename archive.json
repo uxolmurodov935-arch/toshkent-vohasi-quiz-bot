@@ -1442,5 +1442,17 @@
     "slot": 5,
     "question_id": 109,
     "test": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Ijro etuvchi hokimiyat organi qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8129",
+    "message_id": 8129,
+    "day": 11,
+    "slot": 1,
+    "question_id": 31,
+    "test": false
   }
 ]
