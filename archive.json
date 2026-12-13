@@ -1478,5 +1478,17 @@
     "slot": 3,
     "question_id": 6,
     "test": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "16:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "Inson huquqlari umumjahon deklaratsiyasi qachon qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8132",
+    "message_id": 8132,
+    "day": 11,
+    "slot": 4,
+    "question_id": 84,
+    "test": false
   }
 ]
