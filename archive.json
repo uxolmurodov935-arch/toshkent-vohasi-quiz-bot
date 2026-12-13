@@ -1502,5 +1502,17 @@
     "slot": 5,
     "question_id": 61,
     "test": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "11:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Konstitutsiyaviy sudning asosiy vazifasi nima?",
+    "url": "https://t.me/toshkent_vohasi/8144",
+    "message_id": 8144,
+    "day": 12,
+    "slot": 2,
+    "question_id": 32,
+    "test": false
   }
 ]
