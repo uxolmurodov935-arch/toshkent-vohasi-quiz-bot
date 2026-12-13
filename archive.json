@@ -1490,5 +1490,17 @@
     "slot": 4,
     "question_id": 84,
     "test": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Quyidagi davlatlardan qaysi biri federativ davlat?",
+    "url": "https://t.me/toshkent_vohasi/8133",
+    "message_id": 8133,
+    "day": 11,
+    "slot": 5,
+    "question_id": 61,
+    "test": false
   }
 ]
