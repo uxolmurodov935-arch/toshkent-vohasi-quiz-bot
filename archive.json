@@ -1466,5 +1466,17 @@
     "slot": 2,
     "question_id": 110,
     "test": false
+  },
+  {
+    "date": "2026-12-13",
+    "time": "14:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Davlat madhiyasi qachon tasdiqlangan?",
+    "url": "https://t.me/toshkent_vohasi/8131",
+    "message_id": 8131,
+    "day": 11,
+    "slot": 3,
+    "question_id": 6,
+    "test": false
   }
 ]
