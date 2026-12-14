@@ -1514,5 +1514,17 @@
     "slot": 2,
     "question_id": 32,
     "test": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "14:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Mafkuraviy immunitet\" nima?",
+    "url": "https://t.me/toshkent_vohasi/8145",
+    "message_id": 8145,
+    "day": 12,
+    "slot": 3,
+    "question_id": 111,
+    "test": false
   }
 ]
