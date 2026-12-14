@@ -1550,5 +1550,17 @@
     "slot": 5,
     "question_id": 7,
     "test": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "09:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "Shanxay hamkorlik tashkiloti qachon tashkil etilgan?",
+    "url": "https://t.me/toshkent_vohasi/8150",
+    "message_id": 8150,
+    "day": 13,
+    "slot": 1,
+    "question_id": 85,
+    "test": false
   }
 ]
