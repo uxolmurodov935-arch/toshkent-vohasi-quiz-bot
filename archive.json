@@ -1538,5 +1538,17 @@
     "slot": 4,
     "question_id": 62,
     "test": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "18:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Davlat bayrog'ida nechta yulduz tasvirlangan?",
+    "url": "https://t.me/toshkent_vohasi/8147",
+    "message_id": 8147,
+    "day": 12,
+    "slot": 5,
+    "question_id": 7,
+    "test": false
   }
 ]
