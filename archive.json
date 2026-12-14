@@ -1526,5 +1526,17 @@
     "slot": 3,
     "question_id": 111,
     "test": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "16:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Quyidagilardan qaysi biri konstitutsiyaviy monarxiya?",
+    "url": "https://t.me/toshkent_vohasi/8146",
+    "message_id": 8146,
+    "day": 12,
+    "slot": 4,
+    "question_id": 62,
+    "test": false
   }
 ]
