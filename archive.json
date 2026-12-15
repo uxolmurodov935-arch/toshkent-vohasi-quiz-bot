@@ -1586,5 +1586,17 @@
     "slot": 3,
     "question_id": 136,
     "test": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "16:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Davlat tuzilishi shakliga ko'ra O'zbekiston qanday davlat?",
+    "url": "https://t.me/toshkent_vohasi/8157",
+    "message_id": 8157,
+    "day": 13,
+    "slot": 4,
+    "question_id": 33,
+    "test": false
   }
 ]
