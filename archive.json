@@ -1562,5 +1562,17 @@
     "slot": 1,
     "question_id": 85,
     "test": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "11:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "\"Parlament\" atamasi nimani anglatadi?",
+    "url": "https://t.me/toshkent_vohasi/8151",
+    "message_id": 8151,
+    "day": 13,
+    "slot": 2,
+    "question_id": 63,
+    "test": false
   }
 ]
