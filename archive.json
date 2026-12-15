@@ -1610,5 +1610,17 @@
     "slot": 5,
     "question_id": 112,
     "test": false
+  },
+  {
+    "date": "2026-12-16",
+    "time": "09:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Terrorizm\" atamasi qaysi so'zga borib taqaladi?",
+    "url": "https://t.me/toshkent_vohasi/8160",
+    "message_id": 8160,
+    "day": 14,
+    "slot": 1,
+    "question_id": 113,
+    "test": false
   }
 ]
