@@ -1658,5 +1658,17 @@
     "slot": 4,
     "question_id": 34,
     "test": false
+  },
+  {
+    "date": "2026-12-16",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Partiyalar olgan ovozlar ulushiga mutanosib ravishda o'rinlar taqsimlanadigan saylov tizimi qanday ataladi?",
+    "url": "https://t.me/toshkent_vohasi/8164",
+    "message_id": 8164,
+    "day": 14,
+    "slot": 5,
+    "question_id": 64,
+    "test": false
   }
 ]
