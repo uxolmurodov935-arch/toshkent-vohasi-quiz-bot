@@ -1682,5 +1682,17 @@
     "slot": 3,
     "question_id": 9,
     "test": false
+  },
+  {
+    "date": "2026-12-17",
+    "time": "16:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Amir Temur qaysi yili tug'ilgan?",
+    "url": "https://t.me/toshkent_vohasi/8169",
+    "message_id": 8169,
+    "day": 15,
+    "slot": 4,
+    "question_id": 138,
+    "test": false
   }
 ]
