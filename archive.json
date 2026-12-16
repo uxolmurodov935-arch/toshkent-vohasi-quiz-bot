@@ -1622,5 +1622,17 @@
     "slot": 1,
     "question_id": 113,
     "test": false
+  },
+  {
+    "date": "2026-12-16",
+    "time": "11:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Mirzo Ulug'bek qaysi sohadagi yutuqlari bilan mashhur?",
+    "url": "https://t.me/toshkent_vohasi/8161",
+    "message_id": 8161,
+    "day": 14,
+    "slot": 2,
+    "question_id": 137,
+    "test": false
   }
 ]
