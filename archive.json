@@ -1670,5 +1670,17 @@
     "slot": 5,
     "question_id": 64,
     "test": false
+  },
+  {
+    "date": "2026-12-17",
+    "time": "14:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Davlat gerbida qaysi afsonaviy qush tasvirlangan?",
+    "url": "https://t.me/toshkent_vohasi/8168",
+    "message_id": 8168,
+    "day": 15,
+    "slot": 3,
+    "question_id": 9,
+    "test": false
   }
 ]
