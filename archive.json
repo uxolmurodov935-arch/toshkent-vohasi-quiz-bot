@@ -1646,5 +1646,17 @@
     "slot": 3,
     "question_id": 8,
     "test": false
+  },
+  {
+    "date": "2026-12-16",
+    "time": "16:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Mahalla qanday institut hisoblanadi?",
+    "url": "https://t.me/toshkent_vohasi/8163",
+    "message_id": 8163,
+    "day": 14,
+    "slot": 4,
+    "question_id": 34,
+    "test": false
   }
 ]
