@@ -1706,5 +1706,17 @@
     "slot": 5,
     "question_id": 86,
     "test": false
+  },
+  {
+    "date": "2026-12-17",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Referendum nima?",
+    "url": "https://t.me/toshkent_vohasi/8172",
+    "message_id": 8172,
+    "day": 15,
+    "slot": 1,
+    "question_id": 35,
+    "test": false
   }
 ]
