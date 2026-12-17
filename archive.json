@@ -1718,5 +1718,17 @@
     "slot": 1,
     "question_id": 35,
     "test": false
+  },
+  {
+    "date": "2026-12-17",
+    "time": "11:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Majoritar saylov tizimida g‘olibni aniqlashning asosiy mezoni qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8173",
+    "message_id": 8173,
+    "day": 15,
+    "slot": 2,
+    "question_id": 65,
+    "test": false
   }
 ]
