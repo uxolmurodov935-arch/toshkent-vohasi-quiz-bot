@@ -1730,5 +1730,17 @@
     "slot": 2,
     "question_id": 65,
     "test": false
+  },
+  {
+    "date": "2026-12-18",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Oliy Majlisning Inson huquqlari bo'yicha vakili (Ombudsman) nima bilan shug'ullanadi?",
+    "url": "https://t.me/toshkent_vohasi/8176",
+    "message_id": 8176,
+    "day": 16,
+    "slot": 1,
+    "question_id": 36,
+    "test": false
   }
 ]
