@@ -1742,5 +1742,17 @@
     "slot": 1,
     "question_id": 36,
     "test": false
+  },
+  {
+    "date": "2026-12-18",
+    "time": "11:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Milliy valyuta — so'm qachon muomalaga kiritilgan?",
+    "url": "https://t.me/toshkent_vohasi/8184",
+    "message_id": 8184,
+    "day": 16,
+    "slot": 2,
+    "question_id": 10,
+    "test": false
   }
 ]
