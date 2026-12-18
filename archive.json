@@ -1778,5 +1778,17 @@
     "slot": 4,
     "question_id": 66,
     "test": false
+  },
+  {
+    "date": "2026-12-18",
+    "time": "18:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "Shavkat Mirziyoyev Prezident lavozimiga qaysi yili saylangan?",
+    "url": "https://t.me/toshkent_vohasi/8189",
+    "message_id": 8189,
+    "day": 16,
+    "slot": 5,
+    "question_id": 95,
+    "test": false
   }
 ]
