@@ -1766,5 +1766,17 @@
     "slot": 3,
     "question_id": 139,
     "test": false
+  },
+  {
+    "date": "2026-12-18",
+    "time": "16:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Siyosiy plyuralizm nimani anglatadi?",
+    "url": "https://t.me/toshkent_vohasi/8187",
+    "message_id": 8187,
+    "day": 16,
+    "slot": 4,
+    "question_id": 66,
+    "test": false
   }
 ]
