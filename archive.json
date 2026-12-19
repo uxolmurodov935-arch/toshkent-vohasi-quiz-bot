@@ -1790,5 +1790,17 @@
     "slot": 5,
     "question_id": 95,
     "test": false
+  },
+  {
+    "date": "2026-12-19",
+    "time": "09:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Samarqanddagi Registon majmuasi qaysi madrasalardan iborat?",
+    "url": "https://t.me/toshkent_vohasi/8197",
+    "message_id": 8197,
+    "day": 17,
+    "slot": 1,
+    "question_id": 140,
+    "test": false
   }
 ]
