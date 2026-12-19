@@ -1826,5 +1826,17 @@
     "slot": 3,
     "question_id": 87,
     "test": false
+  },
+  {
+    "date": "2026-12-19",
+    "time": "16:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Huquqiy davlatning asosiy belgisi nima?",
+    "url": "https://t.me/toshkent_vohasi/8200",
+    "message_id": 8200,
+    "day": 17,
+    "slot": 4,
+    "question_id": 67,
+    "test": false
   }
 ]
