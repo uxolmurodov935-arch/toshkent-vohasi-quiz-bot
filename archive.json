@@ -1802,5 +1802,17 @@
     "slot": 1,
     "question_id": 140,
     "test": false
+  },
+  {
+    "date": "2026-12-19",
+    "time": "11:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Din va davlat munosabatlarini belgilovchi tamoyil qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8198",
+    "message_id": 8198,
+    "day": 17,
+    "slot": 2,
+    "question_id": 37,
+    "test": false
   }
 ]
