@@ -1838,5 +1838,17 @@
     "slot": 4,
     "question_id": 67,
     "test": false
+  },
+  {
+    "date": "2026-12-19",
+    "time": "18:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "\"Davlat tili haqida\"gi qonun qaysi yili qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8201",
+    "message_id": 8201,
+    "day": 17,
+    "slot": 5,
+    "question_id": 11,
+    "test": false
   }
 ]
