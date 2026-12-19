@@ -1814,5 +1814,17 @@
     "slot": 2,
     "question_id": 37,
     "test": false
+  },
+  {
+    "date": "2026-12-19",
+    "time": "14:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "O'zbekiston nechta davlat bilan chegaradosh?",
+    "url": "https://t.me/toshkent_vohasi/8199",
+    "message_id": 8199,
+    "day": 17,
+    "slot": 3,
+    "question_id": 87,
+    "test": false
   }
 ]
