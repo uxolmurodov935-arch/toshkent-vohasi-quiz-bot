@@ -1898,5 +1898,17 @@
     "slot": 4,
     "question_id": 38,
     "test": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "18:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Lotin yozuviga asoslangan o'zbek alifbosini joriy etish to'g'risidagi qonun qaysi yili qabul qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8206",
+    "message_id": 8206,
+    "day": 18,
+    "slot": 5,
+    "question_id": 12,
+    "test": false
   }
 ]
