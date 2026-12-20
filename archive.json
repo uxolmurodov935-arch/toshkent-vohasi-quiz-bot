@@ -1886,5 +1886,17 @@
     "slot": 3,
     "question_id": 114,
     "test": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Quyidagilardan qaysi biri fuqaroning konstitutsiyaviy burchi?",
+    "url": "https://t.me/toshkent_vohasi/8205",
+    "message_id": 8205,
+    "day": 18,
+    "slot": 4,
+    "question_id": 38,
+    "test": false
   }
 ]
