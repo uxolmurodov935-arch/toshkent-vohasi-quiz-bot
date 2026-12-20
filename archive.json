@@ -1850,5 +1850,17 @@
     "slot": 5,
     "question_id": 11,
     "test": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "09:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Hozirgi O‘zbekiston hududida joylashgan va 1990-yilda UNESCOning Butunjahon merosi ro‘yxatiga kiritilgan obyekt qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8202",
+    "message_id": 8202,
+    "day": 18,
+    "slot": 1,
+    "question_id": 141,
+    "test": false
   }
 ]
