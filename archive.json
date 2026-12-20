@@ -1862,5 +1862,17 @@
     "slot": 1,
     "question_id": 141,
     "test": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "11:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Siyosiy partiyaning asosiy maqsadi nima?",
+    "url": "https://t.me/toshkent_vohasi/8203",
+    "message_id": 8203,
+    "day": 18,
+    "slot": 2,
+    "question_id": 68,
+    "test": false
   }
 ]
