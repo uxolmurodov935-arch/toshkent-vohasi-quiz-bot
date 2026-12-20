@@ -1874,5 +1874,17 @@
     "slot": 2,
     "question_id": 68,
     "test": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "14:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Radikalizm\" atamasi qaysi lotincha so'zdan olingan?",
+    "url": "https://t.me/toshkent_vohasi/8204",
+    "message_id": 8204,
+    "day": 18,
+    "slot": 3,
+    "question_id": 114,
+    "test": false
   }
 ]
