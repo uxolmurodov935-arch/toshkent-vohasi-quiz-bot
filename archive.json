@@ -1934,5 +1934,17 @@
     "slot": 2,
     "question_id": 39,
     "test": false
+  },
+  {
+    "date": "2026-12-21",
+    "time": "14:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Siyosiy madaniyat nima?",
+    "url": "https://t.me/toshkent_vohasi/8210",
+    "message_id": 8210,
+    "day": 19,
+    "slot": 3,
+    "question_id": 69,
+    "test": false
   }
 ]
