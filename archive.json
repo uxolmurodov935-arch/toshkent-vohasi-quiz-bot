@@ -1946,5 +1946,17 @@
     "slot": 3,
     "question_id": 69,
     "test": false
+  },
+  {
+    "date": "2026-12-22",
+    "time": "16:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Palov madaniyati va an'anasi\" UNESCOning nomoddiy madaniy meros ro'yxatiga qachon kiritilgan?",
+    "url": "https://t.me/toshkent_vohasi/8211",
+    "message_id": 8211,
+    "day": 20,
+    "slot": 4,
+    "question_id": 143,
+    "test": false
   }
 ]
