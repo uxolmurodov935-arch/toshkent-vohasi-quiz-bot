@@ -1922,5 +1922,17 @@
     "slot": 1,
     "question_id": 115,
     "test": false
+  },
+  {
+    "date": "2026-12-21",
+    "time": "11:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Quyidagilardan qaysi biri siyosiy partiya hisoblanadi?",
+    "url": "https://t.me/toshkent_vohasi/8209",
+    "message_id": 8209,
+    "day": 19,
+    "slot": 2,
+    "question_id": 39,
+    "test": false
   }
 ]
