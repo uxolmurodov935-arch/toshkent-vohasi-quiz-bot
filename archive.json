@@ -1910,5 +1910,17 @@
     "slot": 5,
     "question_id": 12,
     "test": false
+  },
+  {
+    "date": "2026-12-21",
+    "time": "09:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "“Ommaviy madaniyat” atamasi nimani ifodalaydi?",
+    "url": "https://t.me/toshkent_vohasi/8208",
+    "message_id": 8208,
+    "day": 19,
+    "slot": 1,
+    "question_id": 115,
+    "test": false
   }
 ]
