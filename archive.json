@@ -2006,5 +2006,17 @@
     "slot": 3,
     "question_id": 70,
     "test": false
+  },
+  {
+    "date": "2026-12-23",
+    "time": "18:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "O‘zbekiston Respublikasida davlat boshlig‘i kim?",
+    "url": "https://t.me/toshkent_vohasi/8228",
+    "message_id": 8228,
+    "day": 21,
+    "slot": 5,
+    "question_id": 41,
+    "test": false
   }
 ]
