@@ -1982,5 +1982,17 @@
     "slot": 1,
     "question_id": 116,
     "test": false
+  },
+  {
+    "date": "2026-12-22",
+    "time": "11:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "O'zbekiston Birlashgan Millatlar Tashkilotiga qaysi yili a'zo bo'ldi?",
+    "url": "https://t.me/toshkent_vohasi/8225",
+    "message_id": 8225,
+    "day": 20,
+    "slot": 2,
+    "question_id": 13,
+    "test": false
   }
 ]
