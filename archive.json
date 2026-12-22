@@ -1970,5 +1970,17 @@
     "slot": 5,
     "question_id": 40,
     "test": false
+  },
+  {
+    "date": "2026-12-22",
+    "time": "09:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Globallashuv\" nima?",
+    "url": "https://t.me/toshkent_vohasi/8224",
+    "message_id": 8224,
+    "day": 20,
+    "slot": 1,
+    "question_id": 116,
+    "test": false
   }
 ]
