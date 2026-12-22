@@ -1994,5 +1994,17 @@
     "slot": 2,
     "question_id": 13,
     "test": false
+  },
+  {
+    "date": "2026-12-22",
+    "time": "14:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Totalitar rejim qanday xususiyatga ega?",
+    "url": "https://t.me/toshkent_vohasi/8227",
+    "message_id": 8227,
+    "day": 20,
+    "slot": 3,
+    "question_id": 70,
+    "test": false
   }
 ]
