@@ -2066,5 +2066,17 @@
     "slot": 4,
     "question_id": 117,
     "test": false
+  },
+  {
+    "date": "2026-12-24",
+    "time": "18:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "2020-yil O'zbekistonda qanday nom bilan e'lon qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8239",
+    "message_id": 8239,
+    "day": 22,
+    "slot": 5,
+    "question_id": 98,
+    "test": false
   }
 ]
