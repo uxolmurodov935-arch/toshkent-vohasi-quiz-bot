@@ -2030,5 +2030,17 @@
     "slot": 1,
     "question_id": 97,
     "test": false
+  },
+  {
+    "date": "2026-12-23",
+    "time": "11:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Quyidagilardan qaysi biri demokratiyaning belgisi?",
+    "url": "https://t.me/toshkent_vohasi/8234",
+    "message_id": 8234,
+    "day": 21,
+    "slot": 2,
+    "question_id": 71,
+    "test": false
   }
 ]
