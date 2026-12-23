@@ -2018,5 +2018,17 @@
     "slot": 5,
     "question_id": 41,
     "test": false
+  },
+  {
+    "date": "2026-12-23",
+    "time": "09:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "Oliy Majlis Qonunchilik palatasiga 2024-yildagi saylov qaysi sanada o‘tkazilgan?",
+    "url": "https://t.me/toshkent_vohasi/8233",
+    "message_id": 8233,
+    "day": 21,
+    "slot": 1,
+    "question_id": 97,
+    "test": false
   }
 ]
