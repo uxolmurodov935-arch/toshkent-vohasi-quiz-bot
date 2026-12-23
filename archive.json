@@ -2042,5 +2042,17 @@
     "slot": 2,
     "question_id": 71,
     "test": false
+  },
+  {
+    "date": "2026-12-23",
+    "time": "14:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Qoraqalpog'iston Respublikasi va Toshkent shahridan tashqari O'zbekiston nechta viloyatdan iborat?",
+    "url": "https://t.me/toshkent_vohasi/8237",
+    "message_id": 8237,
+    "day": 21,
+    "slot": 3,
+    "question_id": 14,
+    "test": false
   }
 ]
