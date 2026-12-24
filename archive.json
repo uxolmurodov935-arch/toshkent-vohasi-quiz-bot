@@ -2078,5 +2078,17 @@
     "slot": 5,
     "question_id": 98,
     "test": false
+  },
+  {
+    "date": "2026-12-24",
+    "time": "09:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Alpomish\" dostonining necha yillik yubileyi 1999-yilda nishonlangan?",
+    "url": "https://t.me/toshkent_vohasi/8243",
+    "message_id": 8243,
+    "day": 22,
+    "slot": 1,
+    "question_id": 144,
+    "test": false
   }
 ]
