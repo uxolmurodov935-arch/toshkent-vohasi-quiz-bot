@@ -2090,5 +2090,17 @@
     "slot": 1,
     "question_id": 144,
     "test": false
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Saylovlar qanday tamoyillar asosida o'tkaziladi?",
+    "url": "https://t.me/toshkent_vohasi/8244",
+    "message_id": 8244,
+    "day": 22,
+    "slot": 2,
+    "question_id": 42,
+    "test": false
   }
 ]
