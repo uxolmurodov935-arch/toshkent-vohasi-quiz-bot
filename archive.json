@@ -2114,5 +2114,17 @@
     "slot": 3,
     "question_id": 72,
     "test": false
+  },
+  {
+    "date": "2026-12-24",
+    "time": "16:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Qoraqalpog'iston Respublikasining markazi qaysi shahar?",
+    "url": "https://t.me/toshkent_vohasi/8246",
+    "message_id": 8246,
+    "day": 22,
+    "slot": 4,
+    "question_id": 15,
+    "test": false
   }
 ]
