@@ -2126,5 +2126,17 @@
     "slot": 4,
     "question_id": 15,
     "test": false
+  },
+  {
+    "date": "2026-12-25",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Mudofaa funksiyasi davlatning qaysi funksiyalari guruhiga kiradi?",
+    "url": "https://t.me/toshkent_vohasi/8247",
+    "message_id": 8247,
+    "day": 23,
+    "slot": 5,
+    "question_id": 73,
+    "test": false
   }
 ]
