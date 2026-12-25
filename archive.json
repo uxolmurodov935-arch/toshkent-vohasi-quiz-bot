@@ -2162,5 +2162,17 @@
     "slot": 2,
     "question_id": 145,
     "test": false
+  },
+  {
+    "date": "2026-12-25",
+    "time": "16:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Vazirlar Mahkamasini kim boshqaradi?",
+    "url": "https://t.me/toshkent_vohasi/8365",
+    "message_id": 8365,
+    "day": 23,
+    "slot": 4,
+    "question_id": 43,
+    "test": false
   }
 ]
