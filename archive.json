@@ -2138,5 +2138,17 @@
     "slot": 5,
     "question_id": 73,
     "test": false
+  },
+  {
+    "date": "2026-12-25",
+    "time": "09:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Navro‘z bayrami qaysi kuni nishonlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8363",
+    "message_id": 8363,
+    "day": 23,
+    "slot": 1,
+    "question_id": 16,
+    "test": false
   }
 ]
