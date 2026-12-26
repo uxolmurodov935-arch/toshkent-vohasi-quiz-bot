@@ -2210,5 +2210,17 @@
     "slot": 2,
     "question_id": 99,
     "test": false
+  },
+  {
+    "date": "2026-12-26",
+    "time": "14:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Diplomatiya nima?",
+    "url": "https://t.me/toshkent_vohasi/8370",
+    "message_id": 8370,
+    "day": 24,
+    "slot": 3,
+    "question_id": 74,
+    "test": false
   }
 ]
