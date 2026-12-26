@@ -2186,5 +2186,17 @@
     "slot": 5,
     "question_id": 146,
     "test": false
+  },
+  {
+    "date": "2026-12-26",
+    "time": "09:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "O'zbek tili bayrami qachon nishonlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8368",
+    "message_id": 8368,
+    "day": 24,
+    "slot": 1,
+    "question_id": 119,
+    "test": false
   }
 ]
