@@ -2282,5 +2282,17 @@
     "slot": 4,
     "question_id": 45,
     "test": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "18:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Har yili 14-yanvar kuni qaysi bayram nishonlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8386",
+    "message_id": 8386,
+    "day": 25,
+    "slot": 5,
+    "question_id": 17,
+    "test": false
   }
 ]
