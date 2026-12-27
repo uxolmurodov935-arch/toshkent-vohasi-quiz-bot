@@ -2270,5 +2270,17 @@
     "slot": 3,
     "question_id": 120,
     "test": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "16:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Konstitutsiyaga ko'ra mulk bilan bog'liq qaysi qoida to'g'ri?",
+    "url": "https://t.me/toshkent_vohasi/8385",
+    "message_id": 8385,
+    "day": 25,
+    "slot": 4,
+    "question_id": 45,
+    "test": false
   }
 ]
