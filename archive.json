@@ -2258,5 +2258,17 @@
     "slot": 2,
     "question_id": 147,
     "test": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "14:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "\"Ustoz-shogird\" an'anasi nimani anglatadi?",
+    "url": "https://t.me/toshkent_vohasi/8384",
+    "message_id": 8384,
+    "day": 25,
+    "slot": 3,
+    "question_id": 120,
+    "test": false
   }
 ]
