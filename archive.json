@@ -2234,5 +2234,17 @@
     "slot": 4,
     "question_id": 44,
     "test": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "09:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Davlat boshqaruv shakllarining asosiy turlari qaysilar?",
+    "url": "https://t.me/toshkent_vohasi/8381",
+    "message_id": 8381,
+    "day": 25,
+    "slot": 1,
+    "question_id": 75,
+    "test": false
   }
 ]
