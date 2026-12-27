@@ -2246,5 +2246,17 @@
     "slot": 1,
     "question_id": 75,
     "test": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "11:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Abdulla Avloniyning axloq haqidagi mashhur asari qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8383",
+    "message_id": 8383,
+    "day": 25,
+    "slot": 2,
+    "question_id": 147,
+    "test": false
   }
 ]
