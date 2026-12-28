@@ -2294,5 +2294,17 @@
     "slot": 5,
     "question_id": 17,
     "test": false
+  },
+  {
+    "date": "2026-12-28",
+    "time": "09:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "9-may qaysi sana sifatida nishonlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8387",
+    "message_id": 8387,
+    "day": 26,
+    "slot": 1,
+    "question_id": 18,
+    "test": false
   }
 ]
