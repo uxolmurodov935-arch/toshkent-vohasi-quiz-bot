@@ -2330,5 +2330,17 @@
     "slot": 3,
     "question_id": 19,
     "test": false
+  },
+  {
+    "date": "2026-12-29",
+    "time": "16:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "O‘zbek romanchiligining ilk yirik namunasi sifatida e’tirof etiladigan asar qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8401",
+    "message_id": 8401,
+    "day": 27,
+    "slot": 4,
+    "question_id": 148,
+    "test": false
   }
 ]
