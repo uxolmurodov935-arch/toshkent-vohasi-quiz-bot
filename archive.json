@@ -2306,5 +2306,17 @@
     "slot": 1,
     "question_id": 18,
     "test": false
+  },
+  {
+    "date": "2026-12-28",
+    "time": "11:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Davlatda eng yuqori yuridik kuchga ega hujjat qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8398",
+    "message_id": 8398,
+    "day": 26,
+    "slot": 2,
+    "question_id": 76,
+    "test": false
   }
 ]
