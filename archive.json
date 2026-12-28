@@ -2342,5 +2342,17 @@
     "slot": 4,
     "question_id": 148,
     "test": false
+  },
+  {
+    "date": "2026-12-29",
+    "time": "18:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Saylash va saylanish huquqi qaysi turdagi huquqlarga kiradi?",
+    "url": "https://t.me/toshkent_vohasi/8402",
+    "message_id": 8402,
+    "day": 27,
+    "slot": 5,
+    "question_id": 47,
+    "test": false
   }
 ]
