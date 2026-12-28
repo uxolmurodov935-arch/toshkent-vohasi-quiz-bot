@@ -2318,5 +2318,17 @@
     "slot": 2,
     "question_id": 76,
     "test": false
+  },
+  {
+    "date": "2026-12-29",
+    "time": "14:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "1-oktabr qaysi kasb egalari bayrami?",
+    "url": "https://t.me/toshkent_vohasi/8400",
+    "message_id": 8400,
+    "day": 27,
+    "slot": 3,
+    "question_id": 19,
+    "test": false
   }
 ]
