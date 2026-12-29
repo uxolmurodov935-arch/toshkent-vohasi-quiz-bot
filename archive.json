@@ -2378,5 +2378,17 @@
     "slot": 2,
     "question_id": 122,
     "test": false
+  },
+  {
+    "date": "2026-12-30",
+    "time": "18:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "\"Elektorat\" so'zi kimlarni bildiradi?",
+    "url": "https://t.me/toshkent_vohasi/8407",
+    "message_id": 8407,
+    "day": 28,
+    "slot": 5,
+    "question_id": 78,
+    "test": false
   }
 ]
