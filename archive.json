@@ -2354,5 +2354,17 @@
     "slot": 5,
     "question_id": 47,
     "test": false
+  },
+  {
+    "date": "2026-12-29",
+    "time": "09:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Fuqarolik nima?",
+    "url": "https://t.me/toshkent_vohasi/8405",
+    "message_id": 8405,
+    "day": 27,
+    "slot": 1,
+    "question_id": 77,
+    "test": false
   }
 ]
