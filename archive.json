@@ -2390,5 +2390,17 @@
     "slot": 5,
     "question_id": 78,
     "test": false
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Shaxs huquq va erkinliklari davlat tomonidan nima bilan kafolatlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8408",
+    "message_id": 8408,
+    "day": 28,
+    "slot": 1,
+    "question_id": 48,
+    "test": false
   }
 ]
