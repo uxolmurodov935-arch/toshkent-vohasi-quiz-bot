@@ -2414,5 +2414,17 @@
     "slot": 2,
     "question_id": 20,
     "test": false
+  },
+  {
+    "date": "2026-12-30",
+    "time": "14:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "NATO qaysi yili tuzilgan?",
+    "url": "https://t.me/toshkent_vohasi/8411",
+    "message_id": 8411,
+    "day": 28,
+    "slot": 3,
+    "question_id": 89,
+    "test": false
   }
 ]
