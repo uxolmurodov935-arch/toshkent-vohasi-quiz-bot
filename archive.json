@@ -2438,5 +2438,17 @@
     "slot": 4,
     "question_id": 123,
     "test": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "18:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "\"Kecha va kunduz\" romanining muallifi kim?",
+    "url": "https://t.me/toshkent_vohasi/8413",
+    "message_id": 8413,
+    "day": 29,
+    "slot": 5,
+    "question_id": 149,
+    "test": false
   }
 ]
