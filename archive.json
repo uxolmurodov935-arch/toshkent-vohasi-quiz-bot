@@ -2402,5 +2402,17 @@
     "slot": 1,
     "question_id": 48,
     "test": false
+  },
+  {
+    "date": "2026-12-30",
+    "time": "11:00",
+    "topic": "Mustaqillik va davlat ramzlari",
+    "question": "Mustaqillik kuni qaysi sanada nishonlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8410",
+    "message_id": 8410,
+    "day": 28,
+    "slot": 2,
+    "question_id": 20,
+    "test": false
   }
 ]
