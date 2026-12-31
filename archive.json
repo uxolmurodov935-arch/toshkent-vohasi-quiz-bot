@@ -2486,5 +2486,17 @@
     "slot": 3,
     "question_id": 49,
     "test": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "16:00",
+    "topic": "Yangi O‘zbekiston",
+    "question": "2022-yil qanday nom bilan e'lon qilingan?",
+    "url": "https://t.me/toshkent_vohasi/8417",
+    "message_id": 8417,
+    "day": 29,
+    "slot": 4,
+    "question_id": 100,
+    "test": false
   }
 ]
