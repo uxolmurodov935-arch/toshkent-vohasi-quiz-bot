@@ -2474,5 +2474,17 @@
     "slot": 2,
     "question_id": 124,
     "test": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "14:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "O‘zbekistonda odatiy qonunni qabul qilish jarayonining umumiy ketma-ketligi qaysi?",
+    "url": "https://t.me/toshkent_vohasi/8416",
+    "message_id": 8416,
+    "day": 29,
+    "slot": 3,
+    "question_id": 49,
+    "test": false
   }
 ]
