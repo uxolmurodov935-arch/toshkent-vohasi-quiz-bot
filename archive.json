@@ -2462,5 +2462,17 @@
     "slot": 1,
     "question_id": 79,
     "test": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "11:00",
+    "topic": "Ma’naviyat tushunchasi",
+    "question": "Milliy o'zlikni anglash nima?",
+    "url": "https://t.me/toshkent_vohasi/8415",
+    "message_id": 8415,
+    "day": 29,
+    "slot": 2,
+    "question_id": 124,
+    "test": false
   }
 ]
