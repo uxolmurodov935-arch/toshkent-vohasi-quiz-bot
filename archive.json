@@ -2450,5 +2450,17 @@
     "slot": 5,
     "question_id": 149,
     "test": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "09:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Absenteizm nima?",
+    "url": "https://t.me/toshkent_vohasi/8414",
+    "message_id": 8414,
+    "day": 29,
+    "slot": 1,
+    "question_id": 79,
+    "test": false
   }
 ]
