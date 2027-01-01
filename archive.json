@@ -2510,5 +2510,17 @@
     "slot": 5,
     "question_id": 125,
     "test": false
+  },
+  {
+    "date": "2027-01-01",
+    "time": "09:00",
+    "topic": "Ma’naviy meros va allomalar",
+    "question": "Temuriylar davridagi madaniy va ilmiy yuksalish qanday nomlanadi?",
+    "url": "https://t.me/toshkent_vohasi/8420",
+    "message_id": 8420,
+    "day": 30,
+    "slot": 1,
+    "question_id": 150,
+    "test": false
   }
 ]
