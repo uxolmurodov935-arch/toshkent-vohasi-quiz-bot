@@ -2534,5 +2534,17 @@
     "slot": 2,
     "question_id": 90,
     "test": false
+  },
+  {
+    "date": "2027-01-01",
+    "time": "14:00",
+    "topic": "Konstitutsiya va davlat tuzilishi",
+    "question": "Qoraqalpog'iston Respublikasi hududida qaysi tillar davlat tili hisoblanadi?",
+    "url": "https://t.me/toshkent_vohasi/8422",
+    "message_id": 8422,
+    "day": 30,
+    "slot": 3,
+    "question_id": 50,
+    "test": false
   }
 ]
