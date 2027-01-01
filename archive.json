@@ -2546,5 +2546,17 @@
     "slot": 3,
     "question_id": 50,
     "test": false
+  },
+  {
+    "date": "2027-01-01",
+    "time": "16:00",
+    "topic": "Siyosat nazariyasi",
+    "question": "Lobbizm nima?",
+    "url": "https://t.me/toshkent_vohasi/8423",
+    "message_id": 8423,
+    "day": 30,
+    "slot": 4,
+    "question_id": 80,
+    "test": false
   }
 ]
