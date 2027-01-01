@@ -2522,5 +2522,17 @@
     "slot": 1,
     "question_id": 150,
     "test": false
+  },
+  {
+    "date": "2027-01-01",
+    "time": "11:00",
+    "topic": "Xalqaro munosabatlar",
+    "question": "BMTning nechta rasmiy tili bor?",
+    "url": "https://t.me/toshkent_vohasi/8421",
+    "message_id": 8421,
+    "day": 30,
+    "slot": 2,
+    "question_id": 90,
+    "test": false
   }
 ]
